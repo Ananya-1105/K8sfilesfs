@@ -65,7 +65,7 @@ spec:
     spec:
       containers:
         - name: backend
-          image: ananya1105/k8sbes201d:v3
+          image: ananya1105/k8sbes201d:v4
           ports:
             - containerPort: 8080
           env:
@@ -98,7 +98,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ananya1105/k8sfes201d:v3
+          image: ananya1105/k8sfes201d:v4
           ports:
             - containerPort: 8080
           env:
